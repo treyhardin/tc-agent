@@ -8,6 +8,8 @@ triggers:
 skills_used:
   - skill-name-1
   - skill-name-2
+prompts_used:
+  - fragment-name
 ---
 
 # Agent Name

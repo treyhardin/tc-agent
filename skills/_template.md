@@ -7,6 +7,8 @@ parameters:
   - name: param_name
     description: What this parameter controls
     required: true
+prompts_used:
+  - fragment-name
 ---
 
 # Skill Name
@@ -32,3 +34,8 @@ Description or example of typical input.
 
 ### Output
 Description or example of expected output.
+
+## Improvement Notes
+Running list of observed issues and applied fixes (newest first):
+
+- *(none yet)*
